@@ -1,0 +1,31 @@
+JINSI YA KUPATA LINK YA KUMTUMIA GEMMA (dakika 2!)
+==================================================
+
+Hii website iko kwenye kompyuta yako. Ili Gemma aione kwenye SIMU yake,
+lazima uipandishe mtandaoni (bure, haraka).
+
+NJIA RAHISI ZAIDI — NETLIFY DROP:
+---------------------------------
+1. Fungua browser kwenye simu au kompyuta
+2. Nenda: https://app.netlify.com/drop
+3. Drag & drop FOLDER yote ya "GEMA" (pamoja na picha na nyimbo)
+4. Netlify itakupa LINK mara moja — mfano:
+   https://something-random.netlify.app
+5. Copy link hiyo na mtumie Gemma WhatsApp / SMS
+
+NJIA YA PILI — SURGE (kama una email):
+--------------------------------------
+1. Fungua PowerShell
+2. Andika:
+   cd "C:\Users\scann\OneDrive\Desktop\GEMA"
+   npx surge .
+3. Fuata maelekezo (email + password mara ya kwanza tu)
+4. Utapata link kama: https://gemma-gift.surge.sh
+
+MUHIMU:
+-------
+- Hakikisha folder ina: index.html, picha zote, na Ada-Ehi-ONLY-YOU-JESUS.mp3
+- Gemma afungue link kwenye Chrome au Safari simu yake
+- Anajaza tarehe → abonyeze "Fungua Zawadi"
+
+Imetengenezwa na Scanner Cyber OG — Charles Alfa
